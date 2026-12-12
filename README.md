@@ -1,5 +1,7 @@
 # Sizzlo | Modern Flame-Grilled Dining
 
+![Sizzlo Website Preview](images/sizzlo-preview.png)
+
 Sizzlo is a fictional restaurant website designed to provide a modern and interactive online dining experience.
 
 The website features an attractive design, smooth animations, an interactive food menu, and a takeaway ordering system.
