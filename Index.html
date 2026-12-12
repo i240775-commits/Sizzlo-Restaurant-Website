@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sizzlo | Modern Flame-Grilled Dining</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+          rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Custom Logo Preloader -->
+    <div class="preloader" id="preloader" aria-hidden="true">
+        <div class="preloader-inner">
+            <img src="images/Sizzlo Restaurant Logo in Navy and Coral.png"
+                 alt="Sizzlo Loading"
+                 class="preloader-logo" />
+            <div class="preloader-bar"><span></span></div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="brand">
+                <img src="images/Sizzlo Restaurant Logo in Navy and Coral.png"
+                     alt="Sizzlo Restaurant Logo"
+                     class="brand-logo" />
+                <span class="brand-name">SIZZ<span>LO</span></span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#about" class="nav-link">Atmosphere</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#location" class="nav-link">Visit</a>
+                <a href="#reserve" class="nav-cta">Reserve</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="cart-trigger" id="cartTrigger" aria-label="Open order cart">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                    &#9776;
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Parallax & Ambient Glow -->
+    <section id="home" class="hero">
+        <div class="hero-bg"
+             id="heroBg"
+             style="background-image: url('images/Sizzlo Restaurant Feast in Neon Glow.png');"></div>
+        <div class="hero-glow"></div>
+        <div class="hero-overlay">
+            <div class="container hero-content">
+                <div class="status-pill reveal-hero" id="liveStatus">
+                    <span class="status-dot"></span>
+                    <span class="status-text">Checking kitchen hours...</span>
+                </div>
+                <h1 class="reveal-hero">Bold Flavors.<br />Unforgettable Sizzle.</h1>
+                <p class="reveal-hero">
+                    From rosemary-seared steaks and stacked burgers to decadent desserts and
+                    handcrafted mocktails, every plate at Sizzlo is made to impress.
+                </p>
+                <div class="hero-buttons reveal-hero">
+                    <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                    <a href="#reserve" class="btn btn-outline">Book a Table</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section menu-section">
+        <div class="ambient-glow menu-glow"></div>
+        <div class="container">
+            <div class="section-header" data-reveal="fade-up">
+                <span class="section-tag">Signature Dishes</span>
+                <h2 class="section-title">Crafted From Our Kitchen</h2>
+                <p class="section-subtitle">Click any dish for details or add it straight to your takeaway order.</p>
+            </div>
+
+            <div class="filter-buttons" data-reveal="fade-up">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="mains">Mains</button>
+                <button class="filter-btn" data-category="desserts">Desserts</button>
+                <button class="filter-btn" data-category="drinks">Drinks</button>
+            </div>
+
+            <div class="menu-grid" id="menuGrid">
+                <article class="menu-card"
+                         data-category="mains"
+                         data-reveal="fade-up"
+                         data-id="steak"
+                         data-name="Gourmet Grilled Steak"
+                         data-price="28.00"
+                         data-img="images/Gourmet Grilled Steak with Rosemary.png"
+                         data-desc="Flame-seared prime cut basted in garlic butter and fresh rosemary, served sizzling hot with charred seasonal vegetables."
+                         data-spice="Mild"
+                         data-diet="Chef's Pick • Gluten-Free"
+                         data-portion="320g Prime Cut • Serves 1">
+                    <div class="card-img-wrap">
+                        <img src="images/Gourmet Grilled Steak with Rosemary.png"
+                             alt="Gourmet Grilled Steak with Rosemary" />
+                        <span class="card-badge">Chef's Pick</span>
+                        <span class="quick-view-hint">Quick View</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Gourmet Grilled Steak</h3>
+                            <span class="price">$28.00</span>
+                        </div>
+                        <p>
+                            Flame-seared prime cut basted in garlic butter and fresh rosemary,
+                            served sizzling hot.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-tag">Gluten-Free</span>
+                            <button class="add-cart-btn" type="button">+ Add to Order</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                         data-category="mains"
+                         data-reveal="fade-up"
+                         data-id="burger"
+                         data-name="Sizzlo Burger Feast"
+                         data-price="16.50"
+                         data-img="images/Sizzlo Burger Feast.png"
+                         data-desc="Juicy double-stacked flame-grilled beef patties loaded with melted aged cheddar, smoky house sauce, toasted brioche, and crispy seasoned fries."
+                         data-spice="Medium"
+                         data-diet="Popular • House Favorite"
+                         data-portion="Double Patty + Fries">
+                    <div class="card-img-wrap">
+                        <img src="images/Sizzlo Burger Feast.png"
+                             alt="Sizzlo Burger Feast" />
+                        <span class="card-badge">Popular</span>
+                        <span class="quick-view-hint">Quick View</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Sizzlo Burger Feast</h3>
+                            <span class="price">$16.50</span>
+                        </div>
+                        <p>
+                            Juicy double-stacked grilled burger loaded with melted cheese,
+                            signature sauce, and crispy fries.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-tag">Medium Spice</span>
+                            <button class="add-cart-btn" type="button">+ Add to Order</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                         data-category="mains"
+                         data-reveal="fade-up"
+                         data-id="pizza"
+                         data-name="Cheesy Loaded Pizza"
+                         data-price="18.00"
+                         data-img="images/Cheesy Loaded Pizza Pull.png"
+                         data-desc="Stone-baked hand-stretched crust topped with San Marzano tomato sauce, gourmet toppings, herbs, and an irresistible triple-mozzarella pull."
+                         data-spice="Mild"
+                         data-diet="Shareable • Stone-Baked"
+                         data-portion="12-inch (8 Slices) • Serves 2">
+                    <div class="card-img-wrap">
+                        <img src="images/Cheesy Loaded Pizza Pull.png"
+                             alt="Cheesy Loaded Pizza Pull" />
+                        <span class="quick-view-hint">Quick View</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Cheesy Loaded Pizza</h3>
+                            <span class="price">$18.00</span>
+                        </div>
+                        <p>
+                            Stone-baked crust topped with rich tomato sauce, gourmet toppings,
+                            and an irresistible mozzarella pull.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-tag">Shareable</span>
+                            <button class="add-cart-btn" type="button">+ Add to Order</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                         data-category="mains"
+                         data-reveal="fade-up"
+                         data-id="pasta"
+                         data-name="Mushroom Alfredo Fettuccine"
+                         data-price="17.50"
+                         data-img="images/Creamy Mushroom Alfredo Fettuccine.png"
+                         data-desc="Silky egg fettuccine tossed with sautéed wild mushrooms, roasted garlic, cracked black pepper, aged parmesan, and velvety cream sauce."
+                         data-spice="None"
+                         data-diet="Vegetarian"
+                         data-portion="380g Bowl • Serves 1">
+                    <div class="card-img-wrap">
+                        <img src="images/Creamy Mushroom Alfredo Fettuccine.png"
+                             alt="Creamy Mushroom Alfredo Fettuccine" />
+                        <span class="quick-view-hint">Quick View</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Mushroom Alfredo Fettuccine</h3>
+                            <span class="price">$17.50</span>
+                        </div>
+                        <p>
+                            Silky fettuccine tossed with sautéed wild mushrooms, aged parmesan,
+                            and velvety garlic cream sauce.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-tag">Vegetarian</span>
+                            <button class="add-cart-btn" type="button">+ Add to Order</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                         data-category="desserts"
+                         data-reveal="fade-up"
+                         data-id="cake"
+                         data-name="Decadent Chocolate Cake"
+                         data-price="9.50"
+                         data-img="images/Decadent Chocolate Cake Café Scene.png"
+                         data-desc="Rich multi-layered 70% dark chocolate sponge finished with glossy warm ganache and cocoa dusting for the ultimate sweet finale."
+                         data-spice="None"
+                         data-diet="Vegetarian • Sweet"
+                         data-portion="Generous Cafe Slice">
+                    <div class="card-img-wrap">
+                        <img src="images/Decadent Chocolate Cake Café Scene.png"
+                             alt="Decadent Chocolate Cake" />
+                        <span class="quick-view-hint">Quick View</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Decadent Chocolate Cake</h3>
+                            <span class="price">$9.50</span>
+                        </div>
+                        <p>
+                            Rich layered dark chocolate sponge finished with glossy ganache
+                            for the ultimate sweet finale.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-tag">Vegetarian</span>
+                            <button class="add-cart-btn" type="button">+ Add to Order</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                         data-category="drinks"
+                         data-reveal="fade-up"
+                         data-id="mocktail"
+                         data-name="Citrus Mint Mocktail"
+                         data-price="7.00"
+                         data-img="images/Refreshing Citrus Mint Mocktail.png"
+                         data-desc="Zesty freshly squeezed lime and blood orange muddled with crushed garden mint leaves over crystal ice and crisp sparkling soda."
+                         data-spice="None"
+                         data-diet="Vegan • Zero-Proof"
+                         data-portion="350ml Tall Glass">
+                    <div class="card-img-wrap">
+                        <img src="images/Refreshing Citrus Mint Mocktail.png"
+                             alt="Refreshing Citrus Mint Mocktail" />
+                        <span class="quick-view-hint">Quick View</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Citrus Mint Mocktail</h3>
+                            <span class="price">$7.00</span>
+                        </div>
+                        <p>
+                            Zesty freshly squeezed citrus muddled with garden mint leaves over
+                            crushed ice and sparkling soda.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-tag">Vegan</span>
+                            <button class="add-cart-btn" type="button">+ Add to Order</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Dining Room Section -->
+    <section id="about" class="section about-section">
+        <div class="container about-grid">
+            <div class="about-image" data-reveal="slide-left">
+                <img src="images/Sizzlo Restaurant’s Warm, Modern Dining Room.png"
+                     alt="Sizzlo Restaurant's Warm, Modern Dining Room" />
+            </div>
+            <div class="about-text" data-reveal="slide-right">
+                <span class="section-tag">Our Space</span>
+                <h2 class="section-title left">Warm, Modern &amp; Made for Gathering</h2>
+                <p>
+                    Step into a dining room designed for slow conversations and vibrant
+                    evenings. At Sizzlo, warm lighting, contemporary comfort, and open-flame
+                    aromas come together to turn every meal into an occasion.
+                </p>
+                <ul class="about-highlights">
+                    <li>Fresh, locally sourced ingredients prepared daily</li>
+                    <li>Signature grill, pasta, pizza, and handcrafted beverages</li>
+                    <li>Cozy seating for intimate dinners and group celebrations</li>
+                </ul>
+                <a href="#reserve" class="btn btn-primary">Reserve Your Spot</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guest Reviews Strip -->
+    <section id="reviews" class="section reviews-section">
+        <div class="container">
+            <div class="section-header" data-reveal="fade-up">
+                <span class="section-tag">Guest Love</span>
+                <h2 class="section-title">What Diners Say</h2>
+            </div>
+
+            <div class="review-slider" data-reveal="fade-up">
+                <div class="review-track" id="reviewTrack">
+                    <blockquote class="review-slide active">
+                        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p class="review-quote">
+                            "The rosemary steak arrived sizzling at the table and melted like butter.
+                            Pair it with the Citrus Mint Mocktail—easily the best dinner spot in town."
+                        </p>
+                        <footer class="review-author">
+                            <strong>Amina K.</strong> &bull; Dine-In Guest
+                        </footer>
+                    </blockquote>
+
+                    <blockquote class="review-slide">
+                        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p class="review-quote">
+                            "Warm ambiance, attentive staff, and that Cheesy Loaded Pizza lives up to
+                            every bit of the hype. Our new go-to for Friday nights."
+                        </p>
+                        <footer class="review-author">
+                            <strong>Daniel R.</strong> &bull; Local Food Guide
+                        </footer>
+                    </blockquote>
+
+                    <blockquote class="review-slide">
+                        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p class="review-quote">
+                            "Ordered the Sizzlo Burger Feast and Decadent Chocolate Cake for takeaway.
+                            Still piping hot when it arrived and packed with flavor."
+                        </p>
+                        <footer class="review-author">
+                            <strong>Zara M.</strong> &bull; Verified Takeaway Order
+                        </footer>
+                    </blockquote>
+                </div>
+
+                <div class="review-controls">
+                    <button class="review-nav-btn" id="prevReview" aria-label="Previous review">&larr;</button>
+                    <div class="review-dots" id="reviewDots">
+                        <button class="dot active" data-index="0" aria-label="Review 1"></button>
+                        <button class="dot" data-index="1" aria-label="Review 2"></button>
+                        <button class="dot" data-index="2" aria-label="Review 3"></button>
+                    </div>
+                    <button class="review-nav-btn" id="nextReview" aria-label="Next review">&rarr;</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reserve" class="section reserve-section">
+        <div class="container reserve-container">
+            <div class="section-header" data-reveal="fade-up">
+                <span class="section-tag">Book Online</span>
+                <h2 class="section-title">Reserve a Table</h2>
+            </div>
+
+            <form id="reservationForm" class="reserve-form" data-reveal="zoom-in">
+                <div class="form-row">
+                    <input type="text" id="guestName" placeholder="Full Name" required />
+                    <input type="email" id="guestEmail" placeholder="Email Address" required />
+                </div>
+                <div class="form-row">
+                    <input type="date" id="reserveDate" required />
+                    <input type="time" id="reserveTime" required />
+                    <select id="guestCount" required>
+                        <option value="">Guests</option>
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="6">6 Guests</option>
+                        <option value="8+">8+ Guests</option>
+                    </select>
+                </div>
+                <div class="reserve-actions">
+                    <button type="submit" class="btn btn-primary full-width">
+                        Confirm Reservation
+                    </button>
+                    <button type="button" id="whatsappReserveBtn" class="btn btn-whatsapp full-width">
+                        Book via WhatsApp
+                    </button>
+                </div>
+                <p id="formMessage" class="form-message" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Location & Map Section -->
+    <section id="location" class="section location-section">
+        <div class="container location-grid">
+            <div class="location-info" data-reveal="slide-left">
+                <span class="section-tag">Find Us</span>
+                <h2 class="section-title left">Visit Sizzlo</h2>
+                <p class="location-desc">
+                    Drop by for lunch, sunset mocktails, or a late-night flame-grilled feast.
+                    Complimentary valet parking is available every evening.
+                </p>
+
+                <div class="info-cards">
+                    <div class="info-item">
+                        <h4>Address</h4>
+                        <p>123 Flame Avenue, Downtown Culinary District</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Opening Hours</h4>
+                        <p>Mon – Thu: 12:00 PM – 11:00 PM</p>
+                        <p>Fri – Sun: 12:00 PM – 12:30 AM</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Direct Line</h4>
+                        <p>hello@sizzlo.com &bull; +1 (555) 234-5678</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="map-frame-wrap" data-reveal="slide-right">
+                <iframe title="Sizzlo Restaurant Location Map"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=73.030%2C33.680%2C73.070%2C33.710&layer=mapnik"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" data-reveal="fade-up">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <img src="images/Sizzlo Restaurant Logo in Navy and Coral.png"
+                     alt="Sizzlo Logo"
+                     class="footer-logo" />
+                <p>Flame-grilled favorites and modern comfort dining.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <p><a href="#menu">Signature Menu</a></p>
+                <p><a href="#about">Our Atmosphere</a></p>
+                <p><a href="#reserve">Book a Table</a></p>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>123 Flame Avenue, Downtown</p>
+                <p>hello@sizzlo.com &bull; +1 (555) 234-5678</p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Sizzlo Restaurant. All rights reserved.</p>
+    </footer>
+
+    <!-- Dish Quick-View Modal -->
+    <div class="modal-backdrop" id="dishModal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal-card">
+            <button class="modal-close" id="modalClose" aria-label="Close dish details">&times;</button>
+            <div class="modal-grid">
+                <div class="modal-img-wrap">
+                    <img id="modalImg" src="" alt="" />
+                </div>
+                <div class="modal-body">
+                    <span class="modal-diet" id="modalDiet"></span>
+                    <h3 id="modalTitle"></h3>
+                    <p class="modal-price" id="modalPrice"></p>
+                    <p class="modal-desc" id="modalDesc"></p>
+                    <div class="modal-meta">
+                        <div><span>Spice Level</span><strong id="modalSpice"></strong></div>
+                        <div><span>Portion</span><strong id="modalPortion"></strong></div>
+                    </div>
+                    <button class="btn btn-primary full-width" id="modalAddBtn" type="button">
+                        Add to Takeaway Order
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide-Out Takeaway Cart Drawer -->
+    <div class="cart-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Takeaway Order Cart">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <button class="cart-close" id="cartClose" aria-label="Close cart">&times;</button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <p class="cart-empty">Your takeaway bag is empty. Add a sizzling dish to get started.</p>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-summary-row">
+                <span>Subtotal</span>
+                <span id="cartSubtotal">$0.00</span>
+            </div>
+            <div class="cart-summary-row">
+                <span>Tax (8%)</span>
+                <span id="cartTax">$0.00</span>
+            </div>
+            <div class="cart-summary-row total">
+                <span>Total</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn btn-whatsapp full-width" id="whatsappCheckoutBtn" type="button">
+                Order via WhatsApp
+            </button>
+            <button class="btn btn-clear full-width" id="clearCartBtn" type="button">
+                Clear Bag
+            </button>
+        </div>
+    </aside>
+
+    <!-- Floating WhatsApp Quick Button -->
+    <a href="#"
+       class="whatsapp-float"
+       id="whatsappFloat"
+       aria-label="Chat or order on WhatsApp"
+       title="Quick Order or Inquiry on WhatsApp">
+        <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor" aria-hidden="true">
+            <path d="M16.01 3.2c-7.07 0-12.8 5.73-12.8 12.8 0 2.26.59 4.46 1.72 6.4L3.2 28.8l6.58-1.72a12.74 12.74 0 0 0 6.23 1.62c7.07 0 12.8-5.73 12.8-12.8S23.08 3.2 16.01 3.2zm0 23.33c-2.01 0-3.98-.54-5.7-1.56l-.41-.24-3.9 1.02 1.04-3.8-.27-.42a10.56 10.56 0 0 1-1.63-5.63c0-5.85 4.76-10.61 10.61-10.61 5.85 0 10.61 4.76 10.61 10.61 0 5.85-4.76 10.63-10.35 10.63zm5.82-7.95c-.32-.16-1.88-.93-2.18-1.03-.29-.11-.5-.16-.72.16-.21.32-.82 1.03-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.72-.98-2.36-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.11 1.09-1.11 2.65s1.14 3.07 1.3 3.28c.16.21 2.24 3.42 5.43 4.8.76.33 1.35.52 1.81.67.76.24 1.45.21 2 .13.61-.09 1.88-.77 2.15-1.51.26-.74.26-1.38.19-1.51-.08-.13-.29-.21-.61-.37z" />
+        </svg>
+    </a>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
